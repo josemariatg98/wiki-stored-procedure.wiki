@@ -1,4 +1,4 @@
 # Sidebar wiki
 
-- Prueba 1[Prueba](Otra página)
+- [Prueba](prueba)
 - Prueba 2
